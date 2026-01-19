@@ -1,0 +1,8 @@
+scapy
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+python-dotenv
+websockets
+pydantic
